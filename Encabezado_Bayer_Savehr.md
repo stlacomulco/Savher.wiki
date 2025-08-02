@@ -1,1 +1,1 @@
-<img width="864" height="78" alt="Header_Mail_Bar" src="https://github.com/user-attachments/assets/9f58b715-43d2-4d3d-b58b-1b3f4638a00d" />
+<img width="1728" height="120" alt="Header_Mail_Bar_2" src="https://github.com/user-attachments/assets/c3c43d99-e00b-40ef-a63e-9304cb296aa8" />
